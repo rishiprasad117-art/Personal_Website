@@ -1,91 +1,115 @@
 import type { Portfolio } from "@/lib/types";
 
 const PORTFOLIO_DATA: Portfolio = {
-	name: "Your Name Here",
-	headline: "Aspiring Innovator | Full-Stack Developer | AI Enthusiast",
-	bio: "A results-driven computer science student at [Your University] with a passion for building disruptive, scalable, and user-centric applications. Eager to leverage modern technologies to solve real-world problems and drive impactful change. Currently seeking high-growth internship opportunities for Summer 202X.",
+	name: "Rishi Prasad",
+	headline: "Inventor, Builder, and Social Innovator",
+	bio: "Computer Engineering student at UCLA passionate about designing AI-driven systems that improve lives. From health-tech inventions to education nonprofits, I build technology that merges innovation, empathy, and real-world impact.",
 
-	// Your contact email
-	email: "hello@yourdomain.com",
+	email: "rishi.prasad117@gmail.com",
 
-	// Add your links here
-	// Supported icons: 'GitHub', 'LinkedIn', 'Twitter', 'Blog'
 	links: [
-		{ name: "GitHub", url: "https" },
-		{ name: "LinkedIn", url: "https" },
-		{ name: "Twitter", url: "https" },
-		// { name: "Blog", url: "https://yourblog.com" },
+		{ name: "GitHub", url: "https://github.com/rishiprasad117-art" },
+		{ name: "LinkedIn", url: "https://www.linkedin.com/in/rishi-prasad-939408359" },
 	],
 
-	// Add your skills here
 	skills: [
-		"JavaScript", "TypeScript", "React", "Next.js", "Node.js",
-		"Python", "Go", "Tailwind CSS", "Firebase", "AWS", "Docker", "Kubernetes"
+		"C++", "Python", "TypeScript", "React", "Next.js", "Node.js",
+		"Flutter", "Firebase", "AWS", "MATLAB", "PyTorch", "TensorFlow",
+		"OpenCV", "Pandas", "NumPy", "Git", "Embedded Systems", "Signal Processing"
 	],
 
-	// Add your projects here
 	projects: [
 		{
-			title: "Project 'Synergy'",
-			description: "A decentralized, AI-powered platform to streamline cross-functional team collaboration using a novel blockchain consensus algorithm. Built with a microservices architecture.",
-			stack: ["React", "Node.js", "MongoDB", "Tailwind CSS", "Vercel"],
+			title: "Self-Learning Personal Prescription Medical Assistant",
+			description:
+				"Invented an IoT and ML-powered assistant that monitors medication adherence through motion and weight sensors. Improved prescription adherence by 25% via adaptive reminder algorithms. Filed provisional patent #63/713883 and validated prototypes with clinical advisors.",
+			stack: ["Python", "TensorFlow", "Arduino", "MATLAB", "Firebase"],
 			githubLink: "",
 			liveLink: "",
 		},
 		{
-			title: "VibeCheck",
-			description: "A mobile-first social app that uses sentiment analysis to curate positive news feeds. Leveraged serverless functions for infinite scalability and low-cost operation.",
-			stack: ["React Native", "Firebase", "Google Cloud Functions", "NLP.js"],
+			title: "ClearSkin AI — Real-Time Skin Lesion Analysis",
+			description:
+				"Developed a Flutter–Firebase mobile app integrating CNN models (ResNet-50, DenseNet, MobileNetV2) for skin lesion detection. Trained on 52,000+ dermatological images, boosting accuracy from 75% to 95.7%. Collaborated with physicians and nonprofits for beta testing.",
+			stack: ["Flutter", "Firebase", "PyTorch", "TensorFlow", "Python"],
 			githubLink: "",
 			liveLink: "",
 		},
 		{
-			title: "AlgoVisualizer",
-			description: "A web-based tool for visualizing complex data structures and algorithms, built to help students (like me) understand core CS concepts in an interactive way.",
-			stack: ["TypeScript", "React", "D3.js"],
+			title: "BCAL — UCLA Nutrition & Calorie Tracking AI Assistant",
+			description:
+				"Built a personalized nutrition-tracking web app using Amazon Bedrock and custom CSV-based macros. Integrated AI-driven recommendations for UCLA students to manage diet goals efficiently and intelligently.",
+			stack: ["Next.js", "TypeScript", "Python", "AWS", "Firebase"],
+			githubLink: "",
+			liveLink: "",
+		},
+		{
+			title: "Fantasy Literature NLP Research — University of Cambridge",
+			description:
+				"Applied NLP and semantic abstraction techniques on 15,000+ fantasy novels to identify stylistic and thematic trends. Co-authored a paper analyzing reader perception and genre differentiation using semantic clustering.",
+			stack: ["Python", "NLP", "spaCy", "scikit-learn"],
 			githubLink: "",
 			liveLink: "",
 		},
 	],
 
-	// Add your experience here
 	experience: [
 		{
-			role: "Software Engineer Intern (Incoming)",
-			company: "Big Tech Co / FAANG",
-			date: "Summer 202X",
-			location: "Menlo Park, CA (Remote)",
-			description: "Selected for a highly competitive internship program. Will be joining the [Cloud/AI/Growth] team to work on high-impact, customer-facing features."
+			role: "Inventor & Product Lead",
+			company: "Self-Learning Personal Prescription Medical Assistant",
+			date: "Jan 2023 – 2025",
+			location: "San Jose, CA",
+			description:
+				"Designed and implemented an IoT + ML device to monitor medicine intake using motion and weight sensors. Collaborated with healthcare professionals for longitudinal prototype testing and market validation."
 		},
 		{
-			role: "Club President / Co-Founder",
-			company: "[Your Vibe-Coding Club Name]",
-			date: "Aug 202X - Present",
-			location: "[Your University]",
-			description: "Grew the organization from 5 to 200+ members by fostering a culture of innovation and 'vibecoding.' Organized tech talks with industry leaders from Google, Meta, and hot startups."
+			role: "Co-Founder & Product Developer",
+			company: "ClearSkin AI",
+			date: "Dec 2024 – Present",
+			location: "San Jose, CA",
+			description:
+				"Developed a CNN-based skin lesion detection mobile app using Flutter–Firebase architecture. Improved model accuracy through dataset expansion and augmentation while ensuring clinical usability."
 		},
 		{
-			role: "Teaching Assistant - Intro to CS",
-			company: "[Your University]",
-			date: "Jan 202X - May 202X",
-			location: "[Your University]",
-			description: "Mentored 50+ students, held office hours, and graded assignments for foundational computer science concepts. Received a 95% positive feedback rating from students."
-		}
+			role: "Founder & CEO",
+			company: "Adarsh Nonprofit (501(c)(3))",
+			date: "Jan 2023 – Present",
+			location: "San Jose, CA / Remote",
+			description:
+				"Founded a nonprofit expanding STEM education for 50+ under-resourced students across India. Raised $15K+ for classroom construction and digital learning initiatives, leading a 15-member international team."
+		},
+		{
+			role: "Summer Researcher",
+			company: "UC Davis COSMOS — Electromagnetic Propulsion Lab",
+			date: "Jul 2024 – Aug 2024",
+			location: "Davis, CA",
+			description:
+				"Modeled acceleration and Lorentz forces in MATLAB to evaluate energy efficiency of railgun propulsion. Presented applied electromagnetism findings at the UC Davis COSMOS symposium."
+		},
+		{
+			role: "Research Intern",
+			company: "University of Cambridge (Dr. Taher Pilehvar)",
+			date: "Dec 2023 – Feb 2024",
+			location: "Remote / San Jose, CA",
+			description:
+				"Applied NLP and semantic analysis to 15,000+ fantasy novels to identify stylistic and thematic trends. Contributed to paper on semantic abstraction and reader perception."
+		},
+		{
+			role: "Product Developer",
+			company: "BCAL — AI Nutrition Assistant",
+			date: "2025 – Present",
+			location: "Los Angeles, CA",
+			description:
+				"Built UCLA-specific nutrition assistant using AI-driven macro recommendations and real-time calorie tracking with Amazon Bedrock and Python backend."
+		},
 	],
 
-	// Add any education or awards
 	education: [
 		{
-			degree: "B.S. in Computer Science",
-			institution: "[Your University]",
-			date: "Expected May 202X",
-			note: "Minor in [e.g., Business, Data Science]"
-		},
-		{
-			degree: "Best 'Vibe' Hack",
-			institution: "[Some Hackathon]",
-			date: "Fall 202X",
-			note: "Awarded for the project with the slickest UI and best pitch."
+			degree: "B.S. in Computer Engineering",
+			institution: "University of California, Los Angeles",
+			date: "Expected June 2028",
+			note: "General Engineering Scholarship Recipient"
 		}
 	]
 };

@@ -25,11 +25,11 @@ export default function Home() {
 						{portfolioData.name.split(' ').map(n => n[0]).join('')}
 					</div>
 					<nav className="flex items-center space-x-4">
-						<Link href="#projects" className="text-gray-400 hover:text-white transition-colors">Projects</Link>
-						<Link href="#experience" className="text-gray-400 hover:text-white transition-colors">Experience</Link>
+						<Link href="#projects" className="text-gray-400 hover:text-black transition-colors">Projects</Link>
+						<Link href="#experience" className="text-gray-400 hover:text-black transition-colors">Experience</Link>
 						<Link
 							href={`mailto:${portfolioData.email}`}
-							className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors"
+							className="bg-white-600 hover:bg-white-700 text-black px-4 py-2 rounded-lg text-sm font-medium transition-colors"
 						>
 							Contact Me
 						</Link>
